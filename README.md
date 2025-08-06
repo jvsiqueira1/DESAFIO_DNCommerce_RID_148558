@@ -2,7 +2,7 @@
 
 Sistema completo de gerenciamento de estoque e pedidos para a loja online DNCommerce.
 
-## 🚀 Tecnologias
+## Tecnologias
 
 - **Node.js** - Runtime JavaScript
 - **Express.js** - Framework web
@@ -11,14 +11,14 @@ Sistema completo de gerenciamento de estoque e pedidos para a loja online DNComm
 - **Docker** - Containerização
 - **Docker Compose** - Orquestração de containers
 
-## 📋 Pré-requisitos
+## Pré-requisitos
 
 - Node.js (versão 16 ou superior)
 - Docker e Docker Compose
 - Git
 - Insomnia (para testar a API)
 
-## 🛠️ Instalação
+## Instalação
 
 ### 1. Clone e instale
 ```bash
@@ -42,7 +42,7 @@ docker-compose up -d
 npm run dev
 ```
 
-## 🔑 Credenciais
+## Credenciais
 
 ### Banco de Dados
 - **Host**: `localhost:3306`
@@ -73,7 +73,7 @@ npm run dev
 - Pedido (1) → (N) Itens_Pedido
 - Produto (1) → (N) Itens_Pedido
 
-## 🔗 Endpoints da API
+## Endpoints da API
 
 ### Health Check
 - `GET /health` - Status da API
@@ -108,9 +108,9 @@ npm run dev
 - `DELETE /api/estoque/:id` - Deletar registro de estoque
 - `GET /api/estoque/produto/:produto_id` - Buscar estoque por produto
 
-## 🧪 Testando a API
+## Testando a API
 
-### 📥 Collection do Insomnia
+### Collection do Insomnia
 
 #### Como Importar
 1. Abra o Insomnia
@@ -120,37 +120,37 @@ npm run dev
 
 #### Estrutura da Collection
 
-**🏠 Endpoints Básicos**
-- **🏠 Informações da API** - `GET /`
-- **❤️ Health Check** - `GET /health`
+**Endpoints Básicos**
+- **Informações da API** - `GET /`
+- **Health Check** - `GET /health`
 
-**📦 Produtos**
-- **📋 Listar Produtos** - `GET /api/produtos`
-- **➕ Criar Produto** - `POST /api/produtos`
-- **🔍 Buscar Produto por ID** - `GET /api/produtos/:id`
-- **✏️ Atualizar Produto** - `PUT /api/produtos/:id`
-- **🗑️ Deletar Produto** - `DELETE /api/produtos/:id`
+**Produtos**
+- **Listar Produtos** - `GET /api/produtos`
+- **Criar Produto** - `POST /api/produtos`
+- **Buscar Produto por ID** - `GET /api/produtos/:id`
+- **Atualizar Produto** - `PUT /api/produtos/:id`
+- **Deletar Produto** - `DELETE /api/produtos/:id`
 
-**👥 Clientes**
-- **📋 Listar Clientes** - `GET /api/clientes`
-- **➕ Criar Cliente** - `POST /api/clientes`
-- **🔍 Buscar Cliente por ID** - `GET /api/clientes/:id`
-- **✏️ Atualizar Cliente** - `PUT /api/clientes/:id`
-- **🗑️ Deletar Cliente** - `DELETE /api/clientes/:id`
+**Clientes**
+- **Listar Clientes** - `GET /api/clientes`
+- **Criar Cliente** - `POST /api/clientes`
+- **Buscar Cliente por ID** - `GET /api/clientes/:id`
+- **Atualizar Cliente** - `PUT /api/clientes/:id`
+- **Deletar Cliente** - `DELETE /api/clientes/:id`
 
-**🛒 Pedidos**
-- **📋 Listar Pedidos** - `GET /api/pedidos`
-- **➕ Criar Pedido** - `POST /api/pedidos`
-- **🔍 Buscar Pedido por ID** - `GET /api/pedidos/:id`
-- **✏️ Atualizar Pedido** - `PUT /api/pedidos/:id`
-- **🗑️ Deletar Pedido** - `DELETE /api/pedidos/:id`
+**Pedidos**
+- **Listar Pedidos** - `GET /api/pedidos`
+- **Criar Pedido** - `POST /api/pedidos`
+- **Buscar Pedido por ID** - `GET /api/pedidos/:id`
+- **Atualizar Pedido** - `PUT /api/pedidos/:id`
+- **Deletar Pedido** - `DELETE /api/pedidos/:id`
 
-**📦 Estoque**
-- **📋 Listar Estoque** - `GET /api/estoque`
-- **➕ Criar Registro de Estoque** - `POST /api/estoque`
-- **🔍 Buscar Estoque por ID** - `GET /api/estoque/:id`
-- **✏️ Atualizar Estoque** - `PUT /api/estoque/:id`
-- **🗑️ Deletar Estoque** - `DELETE /api/estoque/:id`
+**Estoque**
+- **Listar Estoque** - `GET /api/estoque`
+- **Criar Registro de Estoque** - `POST /api/estoque`
+- **Buscar Estoque por ID** - `GET /api/estoque/:id`
+- **Atualizar Estoque** - `PUT /api/estoque/:id`
+- **Deletar Estoque** - `DELETE /api/estoque/:id`
 
 #### Configuração do Ambiente
 A collection já vem configurada com as seguintes variáveis:
@@ -181,7 +181,7 @@ A collection já vem configurada com as seguintes variáveis:
 **Terceiro: Limpeza (Opcional)**
 1. **Deletar** - Teste as exclusões
 
-### 📝 Exemplos de Dados
+### Exemplos de Dados
 
 #### Produto
 ```json
@@ -251,7 +251,7 @@ curl http://localhost:3000/health
 docker exec -it dnc_commerce_mysql mysql -u dnc_user -pdnc_password -e "USE dnc_commerce; SHOW TABLES;"
 ```
 
-## 🐳 Docker
+## Docker
 
 ```bash
 # Iniciar
@@ -267,7 +267,7 @@ docker-compose logs -f
 docker-compose down -v && docker-compose up -d
 ```
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 dnc-commerce/
@@ -303,7 +303,7 @@ dnc-commerce/
 └── README.md
 ```
 
-## ⚙️ Configurações
+## Configurações
 
 ### Variáveis de Ambiente (.env)
 ```env
@@ -331,37 +331,30 @@ JWT_SECRET=dnc_commerce_secret_key_2024
 - **HTTP_LOGGING**: Controla logs de requisições HTTP
 - **Valores**: `true` (ativar) ou `false` (desativar)
 
-## 🚀 Status do Projeto
+## Status do Projeto
 
-### ✅ Implementado
-- ✅ Estrutura completa do projeto
-- ✅ Banco de dados MySQL com Docker
-- ✅ Modelos Sequelize com relacionamentos
-- ✅ Controllers com validações robustas
-- ✅ Rotas da API RESTful
-- ✅ Tratamento de erros específicos
-- ✅ Soft delete para produtos e clientes
-- ✅ Controle automático de estoque
-- ✅ Collection do Insomnia completa
-- ✅ Documentação detalhada
+### Implementado
+- Estrutura completa do projeto
+- Banco de dados MySQL com Docker
+- Modelos Sequelize com relacionamentos
+- Controllers com validações robustas
+- Rotas da API RESTful
+- Tratamento de erros específicos
+- Soft delete para produtos e clientes
+- Controle automático de estoque
+- Collection do Insomnia completa
+- Documentação detalhada
 
-### 🎯 Funcionalidades Avançadas
-- ✅ **Validações**: Email, CPF, preços, quantidades
-- ✅ **Relacionamentos**: Pedidos com clientes e itens
-- ✅ **Controle de Estoque**: Atualização automática
-- ✅ **Soft Delete**: Preserva histórico
-- ✅ **Cálculo Automático**: Valores de pedidos
-- ✅ **Geração de Números**: Pedidos automáticos
-- ✅ **Tratamento de Erros**: Respostas específicas
+### Funcionalidades
+- **Validações**: Email, CPF, preços, quantidades
+- **Relacionamentos**: Pedidos com clientes e itens
+- **Controle de Estoque**: Atualização automática
+- **Soft Delete**: Preserva histórico
+- **Cálculo Automático**: Valores de pedidos
+- **Geração de Números**: Pedidos automáticos
+- **Tratamento de Erros**: Respostas específicas
 
-### 🔄 Próximos Passos (Opcional)
-- Testes automatizados
-- Dados de exemplo (seeders)
-- Autenticação e autorização
-- Upload de imagens
-- Relatórios e dashboards
-
-## 🚨 Solução de Problemas
+## Solução de Problemas
 
 ### Se a requisição falhar:
 1. Verifique se a aplicação está rodando (`npm run dev`)
@@ -389,26 +382,6 @@ docker-compose up -d
 docker-compose logs mysql
 ```
 
-## 📝 Desafio DNC
-
-Este projeto atende completamente aos critérios do desafio:
-
-### ✅ Requisitos Atendidos
-- ✅ **Integração de banco de dados** - MySQL com Sequelize
-- ✅ **Armazenamento eficiente** - Modelagem relacional otimizada
-- ✅ **Modelagem de dados** - Entidades bem definidas
-- ✅ **Desenvolvimento de API** - RESTful completa
-- ✅ **Ferramentas de integração** - Docker, Insomnia, DBeaver
-
-### 🎯 Entidades Gerenciadas
-- ✅ **Produtos** - Catálogo completo
-- ✅ **Clientes** - Cadastro com validações
-- ✅ **Vendas** - Sistema de pedidos
-- ✅ **Pedidos** - Gestão de vendas
-- ✅ **Estoque** - Controle de inventário
-
----
+## Desafio DNC
 
 **Desenvolvido para o desafio da DNC - Integração e modelagem de dados de um produto digital.**
-
-**Status**: ✅ **COMPLETO E FUNCIONAL** 
