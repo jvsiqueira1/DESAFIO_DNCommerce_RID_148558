@@ -1,6 +1,6 @@
 # DNCommerce - API de E-commerce
 
-Sistema completo de gerenciamento de estoque e pedidos para a loja online DNCommerce, especializada em produtos de beleza.
+Sistema completo de gerenciamento de estoque e pedidos para a loja online DNCommerce.
 
 ## 🚀 Tecnologias
 
